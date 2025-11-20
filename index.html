@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Pandu — Personal Website</title>
+  <style>
+    :root{--bg:#0f1724;--card:#0b1220;--accent:#ffb86b;--muted:#94a3b8;--glass: rgba(255,255,255,0.04)}
+    *{box-sizing:border-box}
+    body{font-family:system-ui,-apple-system,Segoe UI,Roboto,'Helvetica Neue',Arial;line-height:1.45;margin:0;background:linear-gradient(180deg,#071028 0%, #08132a 60%);color:#e6eef8;min-height:100vh}
+    .container{max-width:960px;margin:36px auto;padding:20px}
+    header{display:flex;align-items:center;gap:18px}
+    .avatar{width:110px;height:110px;border-radius:14px;flex-shrink:0;background:linear-gradient(135deg,#1f2937,#0f1724);display:grid;place-items:center;font-weight:700;font-size:40px;color:var(--accent);box-shadow:0 8px 30px rgba(2,6,23,0.7)}
+    h1{font-size:28px;margin:0}
+    p.lead{color:var(--muted);margin:6px 0 0}
+
+    .card{background:var(--card);padding:18px;border-radius:14px;margin-top:18px;box-shadow:0 6px 30px rgba(2,6,23,0.6)}
+    .grid{display:grid;grid-template-columns:1fr 320px;gap:18px}
+
+    .section-title{display:flex;align-items:center;gap:10px;margin-bottom:12px}
+    .section-title h2{margin:0;font-size:18px}
+    .badge{background:var(--glass);padding:6px 10px;border-radius:999px;color:var(--accent);font-weight:600}
+
+    ul.stats{list-style:none;padding:0;margin:10px 0 0;display:flex;gap:12px}
+    ul.stats li{background:rgba(255,255,255,0.03);padding:10px;border-radius:10px;min-width:110px;text-align:center}
+    ul.stats b{display:block;font-size:16px}
+
+    .achievements{display:flex;flex-direction:column;gap:10px}
+    .achievements .item{background:linear-gradient(180deg, rgba(255,255,255,0.02), transparent);padding:12px;border-radius:10px}
+
+    .games ul{padding-left:18px;margin:6px 0}
+
+    footer{margin-top:20px;color:var(--muted);font-size:13px;text-align:center}
+
+    /* responsive */
+    @media (max-width:880px){.grid{grid-template-columns:1fr;}.avatar{width:92px;height:92px;font-size:34px}.container{margin:20px}}
+
+    /* small button */
+    .btn{display:inline-block;background:var(--accent);color:#09202a;padding:8px 12px;border-radius:10px;text-decoration:none;font-weight:700}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="avatar" aria-hidden="true">P</div>
+      <div>
+        <h1>Pandu</h1>
+        <p class="lead">I am a student in 8th class. I love sports and learning new things.</p>
+        <ul class="stats" aria-hidden="true">
+          <li><b>8th Class</b><span style="color:var(--muted);display:block;margin-top:6px">Student</span></li>
+          <li><b>1st Prize</b><span style="color:var(--muted);display:block;margin-top:6px">Soli test</span></li>
+          <li><b>Kabaddi</b><span style="color:var(--muted);display:block;margin-top:6px">Favourite game</span></li>
+        </ul>
+      </div>
+    </header>
+
+    <div class="grid">
+      <main>
+        <div class="card">
+          <div class="section-title">
+            <h2>About Me</h2>
+            <span class="badge">Hello 👋</span>
+          </div>
+          <p>Hi — I am <strong>Pandu</strong>. I study in 8th class. I enjoy playing team games, especially <strong>kabaddi</strong>. I recently got <strong>1st prize in the soli test</strong>. I like to practise, help my friends, and learn new skills at school.</p>
+        </div>
+
+        <div class="card">
+          <div class="section-title"><h2>Achievements</h2></div>
+          <div class="achievements">
+            <div class="item">
+              <strong>1st Prize — Soli Test</strong>
+              <div style="color:var(--muted);font-size:13px;margin-top:6px">Awarded for top performance in the soli test.</div>
+            </div>
+            <div class="item">
+              <strong>School Participation</strong>
+              <div style="color:var(--muted);font-size:13px;margin-top:6px">Active participant in sports and school events.</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card games">
+          <div class="section-title"><h2>Games & Hobbies</h2></div>
+          <p>I love playing:</p>
+          <ul>
+            <li>Kabaddi (my favourite)</li>
+            <li>Other team sports and running</li>
+          </ul>
+        </div>
+
+      </main>
+
+      <aside>
+        <div class="card">
+          <div class="section-title"><h2>Contact</h2></div>
+          <p style="color:var(--muted);font-size:14px">If you'd like to contact Pandu, replace the details below with your preferred email or phone.</p>
+          <p style="margin-top:12px"><strong>Email:</strong> <span style="color:var(--muted)">pandu@example.com</span></p>
+          <p><strong>Phone:</strong> <span style="color:var(--muted)">+91 9xxxxxxxxx</span></p>
+          <p style="margin-top:12px"><a class="btn" href="#">Say hi</a></p>
+        </div>
+
+        <div class
